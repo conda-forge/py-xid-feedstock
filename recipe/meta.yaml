@@ -1,5 +1,5 @@
 {% set name = "py-xid" %}
-{% set version = "1.0.0" %}
+{% set version = "2.0.0" %}
 
 
 package:
@@ -7,8 +7,8 @@ package:
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/py-xid-{{ version }}.tar.gz
-  sha256: 82e5bbdab92d104fcc2bcb95a169ecaf126e72f838f0da6900efd9a1323ed05f
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace('-', '_') }}-{{ version }}.tar.gz
+  sha256: b5e4aefa93bb1514e5fa633fd841d13da25a754da9e05e1ea7c818eb834e2896
 
 build:
   number: 0
